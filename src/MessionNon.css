@@ -1,0 +1,40 @@
+.MessionNon-Buttons {
+    display:flex;
+    flex-direction: row;
+    width: 100px;
+    justify-content: space-between;
+    padding: 5px;
+    align-items: center;
+}
+
+.MessionNon-Buttons button {
+    width: 30px;
+    height: 30px;  
+    background-color: #fffcfc;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+}
+.MessionNon-Buttons button:hover {
+    background-color: #979696;
+    border:  2px solid #ccc;
+}
+.MessionNon-Buttons button:first-child {
+    color: rgb(255, 68, 68);
+    border: 2px solid red;
+}
+.MessionNon-Buttons button:nth-child(2) {
+    border: 2px solid #ccc;
+    color: rgb(32, 32, 255);
+}
+.MessionNon-Buttons button:last-child {
+    color: rgb(0, 210, 0);
+    border: 2px solid green;
+
+}
+.MessionNon-Buttons button:last-child :hover {
+    background-color: #e0e0e0;
+}
